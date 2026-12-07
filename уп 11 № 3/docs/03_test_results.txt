@@ -1,0 +1,18 @@
+Проверка ограничений:
+[OK] Ограничение сработало: UNIQUE login - IntegrityError
+[OK] Ограничение сработало: NOT NULL last_name - IntegrityError
+[OK] Ограничение сработало: CHECK product price - IntegrityError
+[OK] Ограничение сработало: CHECK product name - IntegrityError
+[OK] Ограничение сработало: CHECK stock quantity - IntegrityError
+[OK] Ограничение сработало: CHECK order item quantity - IntegrityError
+[OK] Ограничение сработало: CHECK login length - IntegrityError
+[OK] Ограничение сработало: CHECK size range - IntegrityError
+[OK] Ограничение сработало: FOREIGN KEY role - IntegrityError
+[OK] Ограничение сработало: RESTRICT role deletion - IntegrityError
+[OK] Ограничение сработало: RESTRICT user deletion - IntegrityError
+[OK] Ограничение сработало: RESTRICT product deletion - IntegrityError
+[OK] ON DELETE CASCADE
+ИТОГО: 13/13 проверок пройдено
+
+Проверка именования:
+[OK] Все имена таблиц и полей соответствуют правилам.
